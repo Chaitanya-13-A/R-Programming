@@ -1,0 +1,58 @@
+
+View(data)
+
+summary(data)
+
+str(data)
+
+x=data$gmat
+
+x
+
+mean(data$gmat)
+median(data$gmat)
+
+install.packages('modeest')
+library(modeest)
+mfv(data$workex)
+
+var(data$datasrno)
+sd(data$workex)
+range(data$gmat)
+
+install.packages('moments')
+library(moments)
+skewness(data$workex)
+kurtosis(data$datasrno)
+
+head(data)
+tail(data)
+
+head(data,10)
+tail(data,10)
+
+data[1:10,1:3]
+data[1:10,c(1:3)]
+data[1:5,-c(1)]
+
+hist(data$gmat)
+hist(data$gmat,col='green',breaks =c(600,625,650,675,700,725,750,775,800),labels=TRUE)
+hist(data$gmat,col='green',breaks =c(600,625,650,675,700,725,750,775,800),labels=TRUE,xlab ='Gmat',ylab ='Count',main='Histogram')
+
+plot(data$workex)
+plot(data$workex,type = 'l',col='blue')
+plot(data,col='pink')
+plot(data$datasrno,data$gmat,col='orange',type='l')
+?plot
+
+barplot(data$workex)
+barplot(data$workex,col='pink',horiz = TRUE)
+
+Pie_sales <- c(0.5, 0.2, 0.3)
+names(Pie_sales) <- c("IPhone", "Samsung", "OnePlus")
+pie(Pie_sales)
+
+boxplot(data$gmat)
+
+data()
+datasets::AirPassengers
